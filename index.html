@@ -1,49 +1,194 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/styles.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
     <title>CozyCup Café</title>
-</head>
-<body>
-    <header>
-        <nav>
-            <div class="logo">
-                <img src="img/logo.png" alt="CozyCup Café Logo">
-            </div>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#menu">Menu</a></li>
-                <li><a href="#about">About Us</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="#home">
+          <img src="img/logo.png" alt="CozyCup Café Logo" class="brand__logo" />
+          <span class="brand__name">CozyCup Café</span>
+        </a>
+
+        <ul class="nav__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </header>
 
-    <section id="home" class="hero">
-        <h1>Welcome to CozyCup Café</h1>
-        <p>Discover Your Perfect Brew</p>
-        <a href="#menu" class="cta-button">Explore Menu</a>
-    </section>
+    <main id="main">
+      <section id="home" class="hero" aria-label="Hero">
+        <div class="hero__overlay"></div>
+        <div class="hero__content container">
+          <p class="hero__kicker">Island vibes • City-quality brews</p>
+          <h1>Welcome to CozyCup Café</h1>
+          <p>
+            Discover your perfect brew—crafted fresh, served warm, enjoyed slow.
+          </p>
 
-    <section id="menu" class="menu">
-        <h2>Our Menu</h2>
-        <!-- Add menu items here -->
-    </section>
+          <div class="hero__actions">
+            <a href="#menu" class="btn btn--primary">Explore Menu</a>
+            <a href="#about" class="btn btn--ghost">Our Story</a>
+          </div>
 
-    <section id="about" class="about">
-        <h2>About Us</h2>
-        <p>Discover the story behind CozyCup Café...</p>
-    </section>
+          <div class="hero__meta" aria-label="Quick info">
+            <div class="pill">8:00 AM – 9:00 PM</div>
+            <div class="pill">Near the town plaza</div>
+            <div class="pill">Cozy seating</div>
+          </div>
+        </div>
+      </section>
 
-    <section id="contact" class="contact">
-        <h2>Contact Us</h2>
-        <p>Have questions or feedback? Reach out to us...</p>
-    </section>
+      <section id="menu" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2>Our Menu</h2>
+            <p>Fan favorites, seasonal specials, and comforting classics.</p>
+          </div>
 
-    <footer>
-        <p>&copy; 2023 CozyCup Café. All rights reserved.</p>
+          <div class="grid">
+            <article class="card">
+              <div class="card__top">
+                <h3>Classic Latte</h3>
+                <span class="price">₱120</span>
+              </div>
+              <p>Rich espresso + steamed milk, balanced and smooth.</p>
+              <div class="tags">
+                <span class="tag">Hot</span><span class="tag">Best seller</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__top">
+                <h3>Iced Caramel</h3>
+                <span class="price">₱140</span>
+              </div>
+              <p>Sweet caramel finish with a bold coffee backbone.</p>
+              <div class="tags">
+                <span class="tag">Cold</span><span class="tag">Sweet</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__top">
+                <h3>Mocha Delight</h3>
+                <span class="price">₱150</span>
+              </div>
+              <p>Chocolate-forward, creamy, with espresso depth.</p>
+              <div class="tags">
+                <span class="tag">Hot/Cold</span
+                ><span class="tag">Chocolate</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__top">
+                <h3>Banana Bread</h3>
+                <span class="price">₱80</span>
+              </div>
+              <p>Soft, lightly toasted, perfect with any brew.</p>
+              <div class="tags">
+                <span class="tag">Snack</span><span class="tag">Fresh</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section--alt">
+        <div class="container">
+          <div class="section__head">
+            <h2>About Us</h2>
+            <p>
+              CozyCup is built for slow mornings, deep conversations, and that
+              one perfect cup. We source quality beans and keep the vibe
+              warm—always.
+            </p>
+          </div>
+
+          <div class="about__stats">
+            <div class="stat">
+              <div class="stat__num">100%</div>
+              <div class="stat__label">Freshly brewed</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">4.8★</div>
+              <div class="stat__label">Customer rating</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">Daily</div>
+              <div class="stat__label">Baked goods</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section--dark">
+        <div class="container">
+          <div class="section__head">
+            <h2>Contact Us</h2>
+            <p>Questions, feedback, or orders? We’re happy to help.</p>
+          </div>
+
+          <div class="contact__grid">
+            <div class="contact__card">
+              <h3>Details</h3>
+              <p><strong>Phone:</strong> 09123456789</p>
+              <p><strong>Email:</strong> 202380393@psu.palawan.edu.ph</p>
+              <p><strong>Address:</strong> CozyCup Café, Main Road</p>
+            </div>
+
+            <form class="contact__card" aria-label="Contact form">
+              <h3>Message</h3>
+              <label>
+                <span>Name</span>
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="your name"
+                  required
+                />
+              </label>
+              <label>
+                <span>Email</span>
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="your email"
+                  required
+                />
+              </label>
+              <label>
+                <span>Message</span>
+                <textarea
+                  name="message"
+                  rows="4"
+                  placeholder="Write your message..."
+                  required
+                ></textarea>
+              </label>
+              <button class="btn btn--primary" type="submit">Send</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p>&copy; 2026 CozyCup Café. All rights reserved.</p>
+        <p class="muted">Made with for calm moments.</p>
+      </div>
     </footer>
-</body>
+  </body>
 </html>
